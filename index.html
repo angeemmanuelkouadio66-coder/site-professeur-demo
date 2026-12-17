@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site personnel (démonstration)</title>
+  <meta name="description" content="Site personnel de démonstration : parcours, engagements, publications et actualités.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="marque" href="#accueil"><span class="monogramme">PN</span><span id="nomSite"></span></a>
+    <nav>
+      <a href="#biographie">Biographie</a>
+      <a href="#engagements">Engagements</a>
+      <a href="#publications">Publications</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div>
+        <p class="surtitre">Site de démonstration</p>
+        <h1 id="titreHero"></h1>
+        <p id="sousTitre"></p>
+        <div class="boutons">
+          <a class="btn" href="#engagements">Découvrir ses engagements</a>
+          <a class="btn contour" href="#publications">Lire ses publications</a>
+        </div>
+      </div>
+      <div class="photo" id="photo">Emplacement de la photographie professionnelle</div>
+    </section>
+
+    <section id="biographie">
+      <h2>Biographie</h2>
+      <ul class="parcours" id="parcours"></ul>
+    </section>
+
+    <section class="gris" id="engagements">
+      <h2>Engagements politiques et citoyens</h2>
+      <div class="grille" id="listeEngagements"></div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications et réflexions</h2>
+      <div class="filtres" id="filtres"></div>
+      <div class="grille" id="articles"></div>
+    </section>
+
+    <section class="gris" id="actualites">
+      <h2>Actualités et interventions</h2>
+      <div class="grille" id="listeActualites"></div>
+    </section>
+
+    <section id="galerie">
+      <h2>Galerie multimédia</h2>
+      <div class="galerie" id="galerieGrille"></div>
+    </section>
+
+    <section class="gris" id="contact">
+      <h2>Contact</h2>
+      <p class="note">En démonstration, le formulaire ouvre votre application e-mail. L'envoi direct viendra avec le serveur.</p>
+      <form id="formContact">
+        <input name="nom" placeholder="Votre nom" required autocomplete="name">
+        <input name="email" type="email" placeholder="Votre e-mail" required autocomplete="email">
+        <input name="sujet" placeholder="Sujet" required>
+        <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+        <button class="btn" type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="pied"></footer>
+
+  <dialog id="lecture"></dialog>
+
+  <script src="contenu.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>s
